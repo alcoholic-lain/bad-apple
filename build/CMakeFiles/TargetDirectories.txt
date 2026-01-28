@@ -1,0 +1,3 @@
+/home/lain/Desktop/my projects/cpp/bad-apple/build/CMakeFiles/bad-apple.dir
+/home/lain/Desktop/my projects/cpp/bad-apple/build/CMakeFiles/edit_cache.dir
+/home/lain/Desktop/my projects/cpp/bad-apple/build/CMakeFiles/rebuild_cache.dir

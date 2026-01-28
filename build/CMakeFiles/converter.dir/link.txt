@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/converter.dir/link.d CMakeFiles/converter.dir/main.cpp.o -o converter  /usr/lib/libopencv_imgcodecs.so.4.13.0 /usr/lib/libopencv_imgproc.so.4.13.0 /usr/lib/libopencv_core.so.4.13.0
